@@ -5,3 +5,7 @@
 * [A diagram with evolving architecture is available](https://padlet.com/kirstastapelfeldt/sm88l9hv1rzy5ezx)
 * The Slack for this project is teammediacat.slack.com
 * Developer Documentation is linked in the [readme](https://github.com/UTMediaCAT/mediacat-docs/blob/master/README.md)
+
+# Meeting Notes
+
+* [[September 29, 2020]]
