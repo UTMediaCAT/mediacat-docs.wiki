@@ -1,3 +1,5 @@
+## Agenda
+
 * Welcome Jacqueline to the project full time - introduce RAs
 * Brand new Travis integration: What level of test coverage (welcome Ansh)
 * Access to repositories (who can merge? who should merge?)
