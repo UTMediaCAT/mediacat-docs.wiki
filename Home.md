@@ -9,3 +9,4 @@
 # Meeting Notes
 
 * [[September 29, 2020]]
+* [[October 06, 2020]]
