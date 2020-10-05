@@ -1,4 +1,8 @@
 ## Agenda
 
 * Jacqueline & Amy presenting research on infrastructure technologies for the project
-* Ticket review
+* Demo of Parser (Danhua)
+* Demo of Crawler (Raiyan)
+* Twitter Crawler - what comes next
+* Parsing sample data from crawler (backend component - Postprocessor)
+* Ticket Update
