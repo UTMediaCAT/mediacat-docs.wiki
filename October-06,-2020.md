@@ -7,3 +7,5 @@
 * Twitter Crawler - what comes next
 * Parsing sample data from crawler (backend component - Postprocessor)
 * Ticket Update
+
+## Notes
