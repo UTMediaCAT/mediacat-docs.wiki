@@ -13,7 +13,7 @@
 
 * Jacqueline: Node.js Express outperforms Python and Flask in terms of input and output operations (when communicating with the crawlers and the application), previous developers on the team also suggested that the Node.js Express framework would be optimal
 
-* Danhua's demo: The processing script notebook walk-through shows 
+* Danhua's demo: the processing script notebook walk-through shows 
     * inserting unique IDs
     * creating new rows for associated twitter handles, this will link related sources together through a matching unique id (ex. twitter accounts debkafile and debka_english)
     * new records with linked ids create the processed version of the dataframe 
@@ -36,6 +36,7 @@
         * downside: date of publication isn't retrieved using Readability.js
     * can build in different handlings/filters for crawling a news source homepage VS an news source article URL
     * separate crawls for each domain, where the domains may be discovered in the different sites
+    * MediaCloud [sitemap parser](https://github.com/mediacloud/ultimate-sitemap-parser) and [feed seeker](https://github.com/mediacloud/feed_seeker) may be useful tools for extracting links of a given domain
 * Twitter Crawler - what comes next
     * selenium or puppeteer?
     * as puppeteer is already being used, priority is exploring this tool
@@ -44,9 +45,8 @@
     * [Date Guesser](https://github.com/mediacloud/date_guesser) from MediaCloud
     * lookup with Google may be able to retrieve the date
 
-* Tickets update
-    * constructing framework for application - Jacqueline
-    * domain crawler - Raiyan conducting sample crawl
-    * design database/datastore approach - wait for further infrastructure design
-    * domain crawler - Alex and Raiyan to meet up and discuss splitting up the work as well as rules for crawling (filters for within-domain and out-of-domain)
-    * Twitter ticket - Danhua will look into puppeteer as a way to retrieve user tweets
+## Tickets update
+* Constructing framework for application - Jacqueline
+* Domain crawler - Raiyan conducting sample crawl; Alex and Raiyan to meet up and discuss splitting up the work as well as rules for crawling (filters for within-domain and out-of-domain)
+* Design database/datastore approach - wait for further infrastructure design
+* Twitter ticket - Danhua will look into puppeteer as a way to retrieve user tweets
