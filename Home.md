@@ -5,6 +5,7 @@
 * [A diagram with evolving architecture is available](https://padlet.com/kirstastapelfeldt/sm88l9hv1rzy5ezx)
 * The Slack for this project is teammediacat.slack.com
 * Developer Documentation is linked in the [readme](https://github.com/UTMediaCAT/mediacat-docs/blob/master/README.md)
+* [Sample CSV scope input/output] (https://docs.google.com/spreadsheets/d/1DJfiLT7XGL0XXttp8q0BKRZkn6swWAQ74gdlcaYG3CI/edit?usp=sharing)
 
 # Meeting Notes
 
