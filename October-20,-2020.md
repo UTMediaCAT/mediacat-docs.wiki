@@ -29,4 +29,4 @@
 
 * Process of ID linking for references to scope handles and articles
     * Extract all citations possible from tweet or article
-    * If hyperlink root or twitter handle is in dataset, keep the citation
+    * If hyperlink or twitter handle is in dataset, keep the citation
