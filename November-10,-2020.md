@@ -1,0 +1,2 @@
+* [Ticket Review](https://github.com/orgs/UTMediaCAT/projects/1)
+* Any progress on installation and running of the crawler? Scheduling installation of the application on ComputeCanada resources and starting crawl Nov 12-13th (due to planned outages)
