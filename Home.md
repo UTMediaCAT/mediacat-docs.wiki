@@ -15,3 +15,4 @@
 * [[October 20, 2020]]
 * [[October 27, 2020]]
 * [[November 02, 2020]]
+* [[November 09, 2020]]
