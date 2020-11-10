@@ -1,6 +1,6 @@
 ## Agenda
 
-## Questions from Research Team
+#### Questions from Research Team
 
 * Can we prioritize a subsection of the scope? (ie those with allsides or pew slant, as well as Israeli and Palestinian?)
 * We currently have tags across different columns – can we leave these tags like this, or do they have to be combined into one column separated by pike?
