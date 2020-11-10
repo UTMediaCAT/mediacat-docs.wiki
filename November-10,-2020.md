@@ -7,6 +7,5 @@
 * Is it okay to leave some cells as “N/A” or should those be blank? 
 * Will the domain crawler do en.africanmanager.com if the scope reads africanmanager.com
 
-
-* [Ticket Review](https://github.com/orgs/UTMediaCAT/projects/1)
-* Any progress on installation and running of the crawler? Scheduling installation of the application on ComputeCanada resources and starting crawl Nov 12-13th (due to planned outages)
+[Ticket Review](https://github.com/orgs/UTMediaCAT/projects/1)
+Any progress on installation and running of the crawler? Scheduling installation of the application on ComputeCanada resources and starting crawl Nov 12-13th (due to planned outages)
