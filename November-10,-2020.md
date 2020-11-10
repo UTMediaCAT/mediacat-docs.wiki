@@ -11,14 +11,6 @@
 Any progress on installation and running of the crawler? Scheduling installation of the application on ComputeCanada resources and starting crawl Nov 12-13th (due to planned outages)
 
 ## Meeting Notes
-## Agenda
-* Can we prioritize a subsection of the scope? (ie those with allsides or pew slant, as well as Israeli and Palestinian?)
-* We currently have tags across different columns – can we leave these tags like this, or do they have to be combined into one column separated by pike?
-* Is it okay to leave some cells as “N/A” or should those be blank? 
-* [Ticket Review](https://github.com/orgs/UTMediaCAT/projects/1)
-* Any progress on installation and running of the crawler? Scheduling installation of the application on ComputeCanada resources and starting crawl Nov 12-13th (due to planned outages)
-
-## Meeting Notes
 * Clarifications on input data formatting
     * Tags should be combined into one column separated by pipes
     * N/As should be switched to blanks
