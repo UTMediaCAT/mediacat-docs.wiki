@@ -17,3 +17,4 @@
 * [[November 03, 2020]]
 * [[November 10, 2020]]
 * [[November 17, 2020]]
+* [[November 24, 2020]]
