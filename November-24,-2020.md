@@ -14,13 +14,14 @@
 * Twitter crawl was completed, full historical data collected! This took ~1 week
     * the alternate Twitter API-using version will be polished and provided publicly as part of MediaCAT
 * Crawler only bringing back homepage and exiting
-    * likely due to the limit of linkcrawling set at 20, "timing out" before actually getting to crawl articles
+    * likely due to the limit of linkcrawling set at 20, reaching limit before actually getting to crawl articles
     * defining this limit - since currently JSON is outputted after completed crawl, how do we define limits? or do we write to individual JSONs while crawl is conducted?
     * do we want to use databases then (ex. MongoDB)?
     * asynchronous nature of crawls & making the crawl "infinite" means that we may be writing to JSON as we are reading from them - this gives reason to consider using databases
     * currently, one JSON file output for everything - this will create tracking issues in the future - this gives reason to change to one JSON for each link
-    * JSONs can be written to a directory as crawl is happening
-    * individual JSONs need to be created, database is not a priority at this point. this will affect the crawl output, as well as the postprocessing and date crawler
+        * JSONs can be written to a directory as crawl is happening
+    * individual JSONs need to be created, but database is not a priority at this point
+        * this will affect the crawl output, as well as the postprocessing and date crawler
 * Postprocessor update
     * the matching between domain and twitter data is working
     * right now the code could read all the individual JSONs at once
