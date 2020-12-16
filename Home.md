@@ -21,3 +21,4 @@
 * [[December 01, 2020]]
 * [[December 08, 2020]]
 * [[December 15, 2020]]
+* [[December 22, 2020]]
