@@ -10,7 +10,7 @@
 # Meeting Notes
 
 ## 2021 Notes
-* [[January 05, 2020]]
+* [[January 05, 2021]]
 * [[January 14, 2020]]
 * [[January 21, 2021]]
 
