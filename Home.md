@@ -14,6 +14,7 @@
 * [[January 14, 2021]]
 * [[January 21, 2021]]
 * [[January 28, 2021]]
+* [[February 04, 2021]]
 
 ## 2020 Notes
 
