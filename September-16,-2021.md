@@ -19,5 +19,3 @@ The log files are found under:
 The log files are stored in the newCrawler folder and once the time period has ended and the crawler is to be restarted, the log file is moved to the logs folder.
 
 ## Action Items
-
-* Alejandro to 
