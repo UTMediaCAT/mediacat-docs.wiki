@@ -35,6 +35,7 @@
 * [[July 29, 2021]]
 * [[August 4, 2021]]
 * [[August 27, 2021]]
+* [[September 16, 2021]]
 
 ## 2020 Notes
 
