@@ -18,4 +18,13 @@ The log files are found under:
     - NYTimes Middle East: '/media/data/batch-crawl/nytimes-middle-east/mediacat-domain-crawler/newCrawler/logs/'
 The log files are stored in the newCrawler folder and once the time period has ended and the crawler is to be restarted, the log file is moved to the logs folder.
 
-## Action Items
+## Update
+* John has managed to run the postprocessor.
+
+## Next steps:
+* Colin & John will meet so that John can introduce Compute Canada
+* Any compute canada resource issues, Alejandro will paste in agenda 
+* reach out to Raiyan to see if can find recording about Compute Canada
+* John will run the postprocessor, and record the size of data from TWINNT & Domain Crawler, and how long it takes, and size of output file
+* John sees a memory error, it could be that the crawl processes never finished and now are taking up more memory. We will write to Raiyan to figure out if we can kill these processes to give space for John to run the postprocessor.
+* Next issue is to see what the output is from the postprocessor, and see if we can do a "single-site" post-processor on that output or if some change needs to happen.
