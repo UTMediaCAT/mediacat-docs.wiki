@@ -11,3 +11,6 @@
 >     if time allows, Colin will attempt a visualization
 
 * Alejandro question: can we start a large crawl soon?
+
+# Postprocessor update
+* John sent it to Colin, and 
