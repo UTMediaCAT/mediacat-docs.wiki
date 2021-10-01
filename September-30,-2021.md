@@ -24,3 +24,5 @@ New Scope Document that we should use in future: https://docs.google.com/spreads
 1. John to review the python script here: https://github.com/UTMediaCAT/mediacat-frontend/blob/master/utils/postprocessing_stacked_area_chart_single_domain_crawl.ipynb and try to run it agains the output from the twitter and domain crawler. We assume that June has built an alternative to the post-processor, and want to see the output. This output should be passed to Colin, or communicate roadblocks.
 
 1. Colin to try making graphs based on output.json (force vector diagram) and interest-output.json (??). Just the twitter output might be an interesting diagram. 
+
+1. John is also re-running a full crawl with the full scope and taking down some data points about how fast (slow) it is. 
