@@ -24,4 +24,5 @@
 * Colin can't run the existing repositories because the data set doesn't have dates on the domain side. 
 * https://github.com/UTMediaCAT/mediacat-domain-crawler/issues/35 was created to make sure we look at the date functions and see what's going on.
 * Colin will create a .csv for Alejandro
-* Colin will author a PR (we reviewed the PR)
+* Colin will author a PR (we reviewed the PR and squashed it)
+* Colin will reprocess JSON file to add dates from URL where available so that he can try to run the stacked area graph. Will also try to get network diagram (force vector) if time allows.
