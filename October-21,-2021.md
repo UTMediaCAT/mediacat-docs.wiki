@@ -26,3 +26,22 @@
 * Colin will create a .csv for Alejandro
 * Colin will author a PR (we reviewed the PR and squashed it)
 * Colin will reprocess JSON file to add dates from URL where available so that he can try to run the stacked area graph. Will also try to get network diagram (force vector) if time allows.
+
+### Action Items
+
+#### John
+
+* Finishing work on size monitoring feature for post-processor and testing
+* Writing Alejandro about the problem with Graham and getting kicked out
+* If time permits, beginning work on the troubleshooting of Metascraper in ticket 35
+
+### Colin
+
+* Providing .csv to Alejandro
+* Reprocessing the output JSON to include the dates that are available in URL for the domain hits
+* Try building the stacked area or network diagrams if time permits
+* Responding with any info requests on the thread that Alejandro starts with Jacqueline
+
+### Alejandro
+
+* Starting thread with Jacqueline - we need to find out how to properly add Colin to the Compute Canada resources and update the documentation to be correct.
