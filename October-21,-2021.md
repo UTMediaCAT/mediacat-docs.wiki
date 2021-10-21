@@ -16,3 +16,6 @@
 * John spent the week looking at the alternatives and verified his original approach was the correct one to take. 
 * New problem: Run out of memory at the very end and didn't process the twitter crawler data and needs to re-run the crawler. Working on an approach to monitor size and write to disk if the process is at risk, and is now seeking to re-run.
 * John is having a problem with Graham cloud that he is trying to address (he keeps getting kicked out). He will write Alejandro who will write the Compute Canada stuff.
+
+1. Problem with SSH into Compute Canada resources
+* Alejandro tried to sort out with Colin but still experiencing the same problem. Adding IP under security groups didn't add anything. Jacqueline added John, so he doesn't know. Documented steps did not work. Alejandro will email Jacqueline to see if she can clarify and if we can get in we need to update documentation.
