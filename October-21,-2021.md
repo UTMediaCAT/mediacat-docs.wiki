@@ -19,3 +19,9 @@
 
 1. Problem with SSH into Compute Canada resources
 * Alejandro tried to sort out with Colin but still experiencing the same problem. Adding IP under security groups didn't add anything. Jacqueline added John, so he doesn't know. Documented steps did not work. Alejandro will email Jacqueline to see if she can clarify and if we can get in we need to update documentation.
+
+1. Visualizations
+* Colin can't run the existing repositories because the data set doesn't have dates on the domain side. 
+* https://github.com/UTMediaCAT/mediacat-domain-crawler/issues/35 was created to make sure we look at the date functions and see what's going on.
+* Colin will create a .csv for Alejandro
+* Colin will author a PR (we reviewed the PR)
