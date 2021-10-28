@@ -48,7 +48,7 @@
 * Responding with any info requests on the thread that Alejandro starts with Jacqueline - resolved. 
 
 ###  issues with summer domain & twitter crawl and/or postprocessor
-- not picking up hyperlinks--still in domain crawl output JSON? In twitter and in domain crawl, hyperlinks are not being picked up and shortened links are not being unfurled in twitter results. 
+- not picking up hyperlinks--still in domain crawl output JSON? In twitter and in domain crawl, hyperlinks are not being picked up and shortened links are not being unfurled in twitter results. See for example: https://twitter.com/michaelroston/status/271310986978394112 
 - not picking up dates & other metadata (author, article, title)
 - seems like domain crawl of nytimes.com/section/world/middleeast & politics
 - difference between csv output for visualizations and csv output as quasi-UI
