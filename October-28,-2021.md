@@ -69,4 +69,5 @@
 * Colin to provide sample date information to Alejandro
 * Alejandro(or RA) to review date information for accuracy
 * Colin to create documentation page around SSH for ComputeCanada resources.
-* John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. Ask Raiyan and confirm that non-scope URLs would still wind up in FoundURLs in the JSON so we can see it's a bug. 
+* John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. 
+* John to ask Raiyan and confirm that non-scope URLs would still wind up in FoundURLs in the JSON so we can see it's a bug in the domain crawler leading to the behaviour we are seeing in the output. 
