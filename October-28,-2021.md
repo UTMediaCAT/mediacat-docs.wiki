@@ -40,20 +40,29 @@
 * If time permits, beginning work on the troubleshooting of Metascraper in ticket 35 - not in depth yet, but when John reviewed the issues Alejandro sent, he did notice an entry "key" - metascraper title and metascraper author. No date information at all. Once John has resolved his current issues he'll move to this ticket. 
 * John goes to look at the 
 
-### update on Colin's action items:
+### Colin notes
 * Provided .csv to Alejandro
-* Reprocessing the output JSON to include the dates that are available in URL for the domain hits. Was able to get NYT articles. The only issue is that whole interest output JSON. Method he uses extracts date from html. Need to double check how the library works, but it's possible that we are bringing back dates of events rather than the date published. 
-* Try building the stacked area or network diagrams if time permits
-* Responding with any info requests on the thread that Alejandro starts with Jacqueline
+* Reprocessing the output JSON to include the dates that are available in URL for the domain hits. Was able to get NYT articles. The only issue is that whole interest output JSON. Method he uses extracts date from html. Need to double check how the library works, but it's possible that we are bringing back dates of events rather than the date published (other dates mentioned in article). 
+* Action Item next meeting: Colin could provide a sample of what he gleaned vis a vis dates for the NYT to see if these are accurate dates against the publication dates of the article. 
+* Try building the stacked area or network diagrams if time permits - will do on Twitter data.
+* Responding with any info requests on the thread that Alejandro starts with Jacqueline - resolved. 
 
-##  issues with summer domain & twitter crawl and/or postprocessor
+###  issues with summer domain & twitter crawl and/or postprocessor
 - not picking up hyperlinks--still in domain crawl output JSON?
 - not picking up dates & other metadata (author, article, title)
 - seems like domain crawl of nytimes.com/section/world/middleeast & politics
 - difference between csv output for visualizations and csv output as quasi-UI
 
-## project questions:
+### project questions:
 - develop a second python domain crawler for domains where it will work? 
 - --> can we add json results to one another? 
 - --> 
 - do a crawl of a domain that is relatively small, e.g., al-monitor.com looks to be only 69,000 pages (nytimes.com is about 43 million).
+
+## Action Items
+
+* John to finish up work on memory issue and start work on Metascraper
+* Colin to build stacked area graph using existing stack area chart builder with twitter data 
+* Colin to provide sample date information to Alejandro
+* Alejandro(or RA) to review date information for accuracy
+* Colin to create documentation page around SSH 
