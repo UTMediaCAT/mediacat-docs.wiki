@@ -26,8 +26,6 @@
 
 ## project questions:
 - develop a second python domain crawler for domains where it will work? 
-- --> can we add json results to one another? 
-- --> 
 - do a crawl of a domain that is relatively small, e.g., al-monitor.com looks to be only 69,000 pages (nytimes.com is about 43 million).
 
 ## Notes
@@ -57,7 +55,6 @@
 ### project questions:
 - develop a second python domain crawler for domains where it will work? 
 - --> can we add json results to one another? 
-- --> 
 - do a crawl of a domain that is relatively small, e.g., al-monitor.com looks to be only 69,000 pages (nytimes.com is about 43 million).
 
 ### Email from Alejandro
