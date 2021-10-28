@@ -71,4 +71,4 @@
 * Colin to create documentation page around SSH for ComputeCanada resources.
 * John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. 
 * John to ask Raiyan and confirm that non-scope URLs would still wind up in FoundURLs in the JSON so we can see it's a bug in the domain crawler leading to the behaviour we are seeing in the output. 
-* John to start a domain crawl at al-monitor.com
+* John to start a domain crawl at al-monitor.com if he can confirm that discovered URLs are not thrown out (where they are written).
