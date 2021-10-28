@@ -35,9 +35,9 @@
 * Alejandro finds the Twitter output very interesting for research and Alejandro shares thanks.
 
 ## update on John's action items:
-* Finishing work on size monitoring feature for post-processor and testing
-* Writing Alejandro about the problem with Graham and getting kicked out
-* If time permits, beginning work on the troubleshooting of Metascraper in ticket 35
+* Was able to get this to work with entire scope so the issue with memory was solved. Able to write data to disk whenever too big. There is still an issue when it reached the merging step where it ran out of memory. The files it was reaching out to merge were too big. John looked at them and they did seem abnormally large. There's a bunch of duplicates in the referrals. An article ID would be mentioned many times when it was referring to a single article. Cleaned this out manually with a small script which is how he got the results. Documenting and integrating this fix. 
+* Writing Alejandro about the problem with Graham and getting kicked out - Couldn't find any memory info in the log, so a dead end. If it happens again, John will go there right away to see if there's a log message. Alejandro notes that we can follow up again with ComputeCanada if necessary. Will leave for now. 
+* If time permits, beginning work on the troubleshooting of Metascraper in ticket 35 - not in depth yet, but when John reviewed the issues Alejandro sent, he did notice an entry "key" - metascraper title and metascraper author. No date information at all.  
 
 ## update on Colin's action items:
 * Providing .csv to Alejandro
