@@ -69,4 +69,4 @@
 * Colin to provide sample date information to Alejandro
 * Alejandro(or RA) to review date information for accuracy
 * Colin to create documentation page around SSH 
-* John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. 
+* John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. Ask Raiyan and confirm that non-scope URLs would wind up in the interest output. 
