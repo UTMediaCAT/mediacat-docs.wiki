@@ -49,8 +49,8 @@
 
 ###  issues with summer domain & twitter crawl and/or postprocessor
 - not picking up hyperlinks--still in domain crawl output JSON? In twitter and in domain crawl, hyperlinks are not being picked up and shortened links are not being unfurled in twitter results. See for example: https://twitter.com/michaelroston/status/271310986978394112 which is in line 51. We are not unfurling the link so it's not showing up as a match. It seems to fit better into post-processor 
-- Attempting to sort this out in the meeting. - Made issue: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
-- not picking up dates & other metadata (author, article, title)
+- not picking up dates & other metadata (author, article, title) Attempting to sort this out in the meeting. - Made issue: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
+- John checked the example Alejandro provided. Only links to the NY Times found. 
 - seems like domain crawl of nytimes.com/section/world/middleeast & politics
 - difference between csv output for visualizations and csv output as quasi-UI
 
@@ -59,6 +59,8 @@
 - --> can we add json results to one another? 
 - --> 
 - do a crawl of a domain that is relatively small, e.g., al-monitor.com looks to be only 69,000 pages (nytimes.com is about 43 million).
+
+### Email from Alejandro
 
 ## Action Items
 
