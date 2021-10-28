@@ -37,8 +37,8 @@
 ### John notes:
 * Was able to get this to work with entire scope so the issue with memory was solved. Able to write data to disk whenever too big. There is still an issue when it reached the merging step where it ran out of memory. The files it was reaching out to merge were too big. John looked at them and they did seem abnormally large. There's a bunch of duplicates in the referrals. An article ID would be mentioned many times when it was referring to a single article. Cleaned this out manually with a small script which is how he got the results. Documenting and integrating this fix. 
 * Writing Alejandro about the problem with Graham and getting kicked out - Couldn't find any memory info in the log, so a dead end. If it happens again, John will go there right away to see if there's a log message. Alejandro notes that we can follow up again with ComputeCanada if necessary. Will leave for now. 
-* If time permits, beginning work on the troubleshooting of Metascraper in ticket 35 - not in depth yet, but when John reviewed the issues Alejandro sent, he did notice an entry "key" - metascraper title and metascraper author. No date information at all. Once John has resolved his current issues he'll move to this ticket. 
-* John goes to look at the 
+* If time permits, beginning work on the troubleshooting of Metascraper in ticket 35 - not in depth yet, but when John reviewed the issues Alejandro sent, he did notice an entry "key" - metascraper title and metascraper author. No date information at all. Once John has resolved his current issues he'll move to ticket https://github.com/UTMediaCAT/mediacat-backend/issues/12 prior to returning to metascraper.
+* John goes to look and confirm's that twitter files have dates. 
 
 ### Colin notes
 * Provided .csv to Alejandro
@@ -48,8 +48,8 @@
 * Responding with any info requests on the thread that Alejandro starts with Jacqueline - resolved. 
 
 ###  issues with summer domain & twitter crawl and/or postprocessor
-- not picking up hyperlinks--still in domain crawl output JSON? In twitter and in domain crawl, hyperlinks are not being picked up and shortened links are not being unfurled in twitter results. See for example: https://twitter.com/michaelroston/status/271310986978394112 which is in line 51. We are not unfurling the link so it's not showing up as a match. It seems to fit better into post-processor - 
-- Attempting to sort this out in the meeting. 
+- not picking up hyperlinks--still in domain crawl output JSON? In twitter and in domain crawl, hyperlinks are not being picked up and shortened links are not being unfurled in twitter results. See for example: https://twitter.com/michaelroston/status/271310986978394112 which is in line 51. We are not unfurling the link so it's not showing up as a match. It seems to fit better into post-processor 
+- Attempting to sort this out in the meeting. - Made issue: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
 - not picking up dates & other metadata (author, article, title)
 - seems like domain crawl of nytimes.com/section/world/middleeast & politics
 - difference between csv output for visualizations and csv output as quasi-UI
@@ -62,8 +62,9 @@
 
 ## Action Items
 
-* John to finish up work on memory issue and start work on Metascraper
+* John to finish up work on memory issue and start work on Made issue: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
 * Colin to build stacked area graph using existing stack area chart builder with twitter data 
 * Colin to provide sample date information to Alejandro
 * Alejandro(or RA) to review date information for accuracy
 * Colin to create documentation page around SSH 
+* John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. 
