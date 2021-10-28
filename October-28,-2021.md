@@ -62,6 +62,15 @@
 
 ### Email from Alejandro
 
+* there are a lot of repeated examples, though some of these seem to be because new updates are added to basically the same page, for example: 
+for JPost (search "Jerusalem Post"): https://www.nytimes.com/live/2021/05/13/world/israel-gaza-news/warnings-of-civil-war-as-arabs-and-jews-face-off-violently-in-israels-streets
+& 
+https://www.nytimes.com/live/2021/05/13/world/israel-gaza-news/the-number-and-range-of-hamas-rockets-has-caught-israelis-by-surprise
+likewise for those two JPost examples, not only is the term "Jerusalem Post" found as a text alias but there is an embedded hyperlink to JPost which isn't picked up
+the date range of articles is very limited, only from 2021
+the articles seem to come from a range of different topics that probably were never listed under NYTimes "middle east" or "politics"
+there are also some false positives due to my own scope input ("NRG" is the name of stadiums and companies, or "Globes" as in Golden Globes)
+
 ## Action Items
 
 * John to finish up work on memory issue and start work on Made issue: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
