@@ -71,7 +71,7 @@ there are also some false positives due to my own scope input ("NRG" is the name
 
 ## Action Items
 
-* John to finish up work on memory issue and start work on Made issue: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
+* John to finish up work on memory issue and start work on: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
 * Colin to build stacked area graph using existing stack area chart builder with twitter data 
 * Colin to provide sample date information to Alejandro
 * Alejandro(or RA) to review date information for accuracy
