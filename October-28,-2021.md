@@ -34,14 +34,15 @@
 
 * Alejandro finds the Twitter output very interesting for research and Alejandro shares thanks.
 
-## update on John's action items:
+### John notes:
 * Was able to get this to work with entire scope so the issue with memory was solved. Able to write data to disk whenever too big. There is still an issue when it reached the merging step where it ran out of memory. The files it was reaching out to merge were too big. John looked at them and they did seem abnormally large. There's a bunch of duplicates in the referrals. An article ID would be mentioned many times when it was referring to a single article. Cleaned this out manually with a small script which is how he got the results. Documenting and integrating this fix. 
 * Writing Alejandro about the problem with Graham and getting kicked out - Couldn't find any memory info in the log, so a dead end. If it happens again, John will go there right away to see if there's a log message. Alejandro notes that we can follow up again with ComputeCanada if necessary. Will leave for now. 
-* If time permits, beginning work on the troubleshooting of Metascraper in ticket 35 - not in depth yet, but when John reviewed the issues Alejandro sent, he did notice an entry "key" - metascraper title and metascraper author. No date information at all.  
+* If time permits, beginning work on the troubleshooting of Metascraper in ticket 35 - not in depth yet, but when John reviewed the issues Alejandro sent, he did notice an entry "key" - metascraper title and metascraper author. No date information at all. Once John has resolved his current issues he'll move to this ticket. 
+* John goes to look at the 
 
-## update on Colin's action items:
-* Providing .csv to Alejandro
-* Reprocessing the output JSON to include the dates that are available in URL for the domain hits
+### update on Colin's action items:
+* Provided .csv to Alejandro
+* Reprocessing the output JSON to include the dates that are available in URL for the domain hits. Was able to get NYT articles. The only issue is that whole interest output JSON. Method he uses extracts date from html. Need to double check how the library works, but it's possible that we are bringing back dates of events rather than the date published. 
 * Try building the stacked area or network diagrams if time permits
 * Responding with any info requests on the thread that Alejandro starts with Jacqueline
 
