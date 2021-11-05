@@ -46,3 +46,4 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * Alejandro and Colin to check accuracy of stacked area graph. 
 * Is Shensong coming to a meeting?
 * Colin to add dates workaround to repository: https://github.com/UTMediaCAT/mediacat-backend
+* John: If we can sort out stuff from Raiyan, great, but we will run al-mointor.com crawl regardless. 
