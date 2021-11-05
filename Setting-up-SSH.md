@@ -23,7 +23,9 @@
 
   `cat /tmp/id_rsa.pub >> ~/.ssh/authorized_keys`
 
-  `>>` appends the contents of `/tmp/id_rsa.pub` to `~/.ssh/authorized_keys`. If you ovewrite this file no one will have access to the server, so be careful.
+  `>>` appends the contents of `/tmp/id_rsa.pub` to `~/.ssh/authorized_keys`. 
+
+  If you overwrite this file no one will have access to the server, so be careful.
 
 # Additional notes
 * Additional notes can be found in this [google doc](https://docs.google.com/document/d/1X47ZSj8U6fVSQYuwgMe3kL9czuSuxA4n69txKXT0URQ/edit)
