@@ -45,4 +45,4 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * John to let Alejandro know if Raiyan hasn't responded by Monday. 
 * Alejandro and Colin to check accuracy of stacked area graph. 
 * Is Shensong coming to a meeting?
-* Colin to add dates workaround to repository.
+* Colin to add dates workaround to repository: https://github.com/UTMediaCAT/mediacat-backend
