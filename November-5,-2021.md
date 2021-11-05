@@ -21,7 +21,8 @@
 * John to finish up work on memory issue
 Graham issue came up again, but when he went through the same steps to reproduce he is getting a new message about not being able to retrieve projects (eep). Close to a solution, but unsure. 
 * John worked on implementing this in the post-processor: https://github.com/UTMediaCAT/mediacat-backend/issues/12 The step of loading the twitter issue it took hours to load. 
-* Script that creates new copies of .csv with unfurled URLs. Added a function to add this to the twitter crawler. It seems to work fine, but could be expensive and slow down the crawl. John wrote a script to rewrite the .csv that we could also use to process the data after it was crawled. 
+* Script that creates new copies of .csv with unfurled URLs. Added a function to add this to the twitter crawler. It seems to work fine, but could be expensive and slow down the crawl. John wrote a script to rewrite the .csv that we could also use to process the data after it was crawled. Updated https://github.com/UTMediaCAT/mediacat-backend/issues/12 
+* Raiyan didn't answer John re: empty keys in JSON and foundurl. John also asked him about metascraper. We'll wait another week. 
 
 * Colin to build stacked area graph using existing stack area chart builder with twitter data 
 * Colin to provide sample date information to Alejandro
@@ -37,3 +38,4 @@ Graham issue came up again, but when he went through the same steps to reproduce
 
 * John to follow up with new issues in Graham cloud regarding memory.
 * John to update https://github.com/UTMediaCAT/mediacat-backend/issues/1 with progress on memory issues in application (He thinks we've got this resolved, but just need to test)
+* John to set up a twitter crawl with the modified code (that seeks to unfurl each URL) to see what kind of performance hit the crawler takes. 
