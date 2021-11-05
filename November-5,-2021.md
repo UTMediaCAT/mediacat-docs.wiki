@@ -47,3 +47,4 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * Is Shensong coming to a meeting?
 * Colin to add dates workaround to repository: https://github.com/UTMediaCAT/mediacat-backend
 * John: If we can sort out stuff from Raiyan, great, but we will run al-mointor.com crawl regardless. 
+* John to look at https://padlet.com/kirstastapelfeldt/sm88l9hv1rzy5ezx and the definition of the parts of the crawler. Make any suggestions for modifying this description for clarity and accuracy. 
