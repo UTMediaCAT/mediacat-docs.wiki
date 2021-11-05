@@ -1,5 +1,21 @@
 # Agenda
-## Action Items from last day
+
+## Action Items from last meeting
+
+* John to finish up work on memory issue and start work on: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
+* Colin to build stacked area graph using existing stack area chart builder with twitter data 
+* Colin to provide sample date information to Alejandro
+* Alejandro(or RA) to review date information for accuracy
+* Colin to create documentation page around SSH for ComputeCanada resources.
+* John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. 
+* John to ask Raiyan and confirm that non-scope URLs would still wind up in FoundURLs in the JSON so we can see it's a bug in the domain crawler leading to the behaviour we are seeing in the output. 
+* John to start a domain crawl at al-monitor.com if he can confirm that discovered URLs are not thrown out (where they are written).
+* Colin to look at Voyage repository sometime in the next couple of weeks probably (not for the next meeting)
+* Alejandro to reach out to Shensong to see if he can come to some earlier MediaCat meetings
+
+## Notes
+
+* Alejandro got in the ComputeCanada application! (Hooray!) KPP stuff wound up being a great connection to make in the application. 
 * John to finish up work on memory issue and start work on: https://github.com/UTMediaCAT/mediacat-backend/issues/12 
 * Colin to build stacked area graph using existing stack area chart builder with twitter data 
 * Colin to provide sample date information to Alejandro
