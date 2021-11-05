@@ -39,3 +39,4 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * John to follow up with new issues in Graham cloud regarding memory.
 * John to update https://github.com/UTMediaCAT/mediacat-backend/issues/1 with progress on memory issues in application (He thinks we've got this resolved, but just need to test)
 * John to set up a twitter crawl with the modified code (that seeks to unfurl each URL) to see what kind of performance hit the crawler takes. 
+* John to let Alejandro know if Raiyan hasn't responded by Monday. 
