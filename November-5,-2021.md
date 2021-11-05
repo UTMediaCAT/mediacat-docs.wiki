@@ -36,6 +36,7 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * John to start a domain crawl at al-monitor.com if he can confirm that discovered URLs are not thrown out (where they are written).
 * Colin to look at Voyage repository sometime in the next couple of weeks probably (not for the next meeting)
 * Alejandro to reach out to Shensong to see if he can come to some earlier MediaCat meetings
+* Alejandro asks: Is it possible to get a CSV with the following columns in addition to what there is: tween author (handle) tweet text, date, specific expanded URL in tweet (where there is one) all mentioned twitter handles with spikes in between. 
 
 ## Action Items
 
@@ -48,3 +49,4 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * Colin to add dates workaround to repository: https://github.com/UTMediaCAT/mediacat-backend
 * John: If we can sort out stuff from Raiyan, great, but we will run al-mointor.com crawl regardless. 
 * John to look at https://padlet.com/kirstastapelfeldt/sm88l9hv1rzy5ezx and the definition of the parts of the crawler. Make any suggestions for modifying this description for clarity and accuracy. 
+* Colin to generate another .csv for Alejandro with these additional fields: tweet author (handle) tweet text, date, specific expanded URL in tweet (where there is one) all mentioned twitter handles with spikes in between. 
