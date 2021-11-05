@@ -24,8 +24,9 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * Script that creates new copies of .csv with unfurled URLs. Added a function to add this to the twitter crawler. It seems to work fine, but could be expensive and slow down the crawl. John wrote a script to rewrite the .csv that we could also use to process the data after it was crawled. Updated https://github.com/UTMediaCAT/mediacat-backend/issues/12 
 * Raiyan didn't answer John re: empty keys in JSON and foundurl. John also asked him about metascraper. We'll wait another week. 
 
-* Colin to build stacked area graph using existing stack area chart builder with twitter data 
-* Colin to provide sample date information to Alejandro
+* Colin to build stacked area graph using existing stack area chart builder with twitter data. Colin refactored code and needs to double check that stacked area chart is correct. Sent it to Alejandro. 
+ 
+* Colin to provide sample date information to Alejandro - complete! 
 * Alejandro(or RA) to review date information for accuracy
 * Colin to create documentation page around SSH for ComputeCanada resources.
 * John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. 
@@ -40,3 +41,4 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * John to update https://github.com/UTMediaCAT/mediacat-backend/issues/1 with progress on memory issues in application (He thinks we've got this resolved, but just need to test)
 * John to set up a twitter crawl with the modified code (that seeks to unfurl each URL) to see what kind of performance hit the crawler takes. 
 * John to let Alejandro know if Raiyan hasn't responded by Monday. 
+* Alejandro and Colin to check accuracy of stacked area graph. 
