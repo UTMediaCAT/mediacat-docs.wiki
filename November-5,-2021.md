@@ -27,8 +27,10 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * Colin to build stacked area graph using existing stack area chart builder with twitter data. Colin refactored code and needs to double check that stacked area chart is correct. Sent it to Alejandro. 
  
 * Colin to provide sample date information to Alejandro - complete! 
-* Alejandro(or RA) to review date information for accuracy
-* Colin to create documentation page around SSH for ComputeCanada resources.
+* Alejandro(or RA) to review date information for accuracy - complete! 
+
+* Colin to create documentation page around SSH for ComputeCanada resources - added to the wiki! (There's now a setting up SSH section)
+
 * John to talk to Jacqueline about the role of Metascraper/how to run and in the next meeting we will update the programmatic flow diagram in Padlet to document this. 
 * John to ask Raiyan and confirm that non-scope URLs would still wind up in FoundURLs in the JSON so we can see it's a bug in the domain crawler leading to the behaviour we are seeing in the output. 
 * John to start a domain crawl at al-monitor.com if he can confirm that discovered URLs are not thrown out (where they are written).
@@ -42,3 +44,4 @@ Graham issue came up again, but when he went through the same steps to reproduce
 * John to set up a twitter crawl with the modified code (that seeks to unfurl each URL) to see what kind of performance hit the crawler takes. 
 * John to let Alejandro know if Raiyan hasn't responded by Monday. 
 * Alejandro and Colin to check accuracy of stacked area graph. 
+* Is Shensong coming to a meeting?
