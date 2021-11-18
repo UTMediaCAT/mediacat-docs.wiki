@@ -9,4 +9,4 @@
 * Colin: count with stacked area chart? 
 * Colin: a chance to look at python crawler? 
 * Alejandro: KPP/MediaCAT twitter crawl scope ready - when good time? 
-* Alejandro: RA working on updating scope
+* Alejandro: RA working on updating scope, where add link? MVP?
