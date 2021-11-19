@@ -56,7 +56,7 @@
 * Alejandro: update the MVP with scope section
 
 
-# Tasks:
+# Tasks (should be the same as action items):
 * John:
   * utility to add relevant urls from scope to "found_url"
     * question: would we want a whole list of urls for each JSON file/node (article) or each row of csv (tweets)? Shouldn't the postprocessor decide which are relevant and which are not? 
