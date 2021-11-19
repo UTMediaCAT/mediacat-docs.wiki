@@ -11,8 +11,50 @@
 * Alejandro: KPP/MediaCAT twitter crawl scope ready - when good time? 
 * Alejandro: RA working on updating scope, where add link? MVP?
 
-# Notes not saved from meeting -- human error
-* unfortuantely, Alejandro didn't save his notes
+# out-of-scope url issue
+* memory issue in notes
+* problem seems to be that crawler writes to found_url, and if do single domain crawl means that nothing gets written there
+* John will create a utility script to read the html in a single-domain crawl output to populate the found_url based on the complete scope
+  * then the postprocessor should work without modification
+
+# metascraper
+* doesn't think we can use the one that's in the crawler now -- need to research this
+* John will research Jacqueline's version of the metascraper and see if there's something better
+
+# Short URL expander
+* seems to be working, and will be added to the twitter crawler 
+* shouldn't affect anything else in crawler, self-contained 
+* there's a variable with the option to unfurl -- JOhn will document (add -e to command line)
+* already ran script to expand short urls on previous NYT twitter crawl
+
+# Al-Monitor Crawl:
+* started on Monday: writing to temp directory that is only 7 GB, John is emptying manually
+* another issue: error with JSON trying to read, hopefully won't crawl a page twice 
+ * can this be checked? John will look into whether it's possible to check non-dupblication based on names
+* 73,000 JSONs so far, should finish soon hopefully
+* John will update Alejandro on whether it's done or not
+
+# Colin's pull requests
+* John approved, Colin will merge
+
+# scopes for crawl
+* Alejandro will add to MVP creating a section with documentation
+* Alejandro will meet with John to go over the KPP/MediaCAT crawl
+
+# Action Items:
+* John:
+  * make and run utility for populating found_url before entering into postprocessor
+  * merge short url expander and document on how to use the variable
+  * update Alejandro on al-monitor crawl, and check to see if duplicates are created or not (question on whether the name is sufficient to check)
+  * research the metascraper (esp date) issue
+
+* Colin: 
+  * produce csvs from newly-postprocessed NYT twitter data
+  * likewise new stacked area on re-processed NYT twitter data
+  * if time look at python crawler 
+
+* Alejandro: update the MVP with scope section
+
 
 # Tasks:
 * John:
