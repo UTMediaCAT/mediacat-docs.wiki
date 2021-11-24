@@ -2,6 +2,8 @@
 * John:
   * utility to add relevant urls from scope to "found_url"
     * question: would we want a whole list of urls for each JSON file/node (article) or each row of csv (tweets)? Shouldn't the postprocessor decide which are relevant and which are not? 
+  * issue with postprocessor with distinct scope from crawler: from John's email: " especially where the cross-matching and output creation is done and I noticed that the ‘found_urls’ are never cross-referenced with the scope which is why the tweet in question is not included in referring ids in output.json. This is confirmed by the fact that all the tweets in the Haaretz CSV you sent to me earlier explicitly included “Haaretz” or “Ha’aretz” in the tweet text; since text aliases are matched, these tweets were included in output.json. Referrals coming via ‘found_urls’ in the tweets are only counted if the url was part of the crawled domain data."
+    * example in email
   * document the twitter crawler feature of expanding short urls, and push to master
   * update on the al-monitor crawl on Monday
   * do some research on metascraper, looking into what Jacqueline had come up with and seeing if there is some other way
