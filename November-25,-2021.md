@@ -53,6 +53,16 @@ Has tried running a couple of times. Says it's still crawling but there are 100,
 * Raiyan suggested a rework of the script without database, which John did, and got 7 out of 10 tried. Will try against a slightly larger sample and report back. Colin also used a library that made a call (a python library). This is the one he used: https://github.com/adbar/htmldate. Colin's script is in back-end utils. Not fully complete. 
 
 * Colin:
+
+### CSV created from revised NYT twitter data
+
+
+### Stacked Chart
+
+
+### Python Crawler
+
+
   * generate csv with information from revised NYT twitter data as discussed (ie with expanded short url)
   * generate new stacked area chart (esp with rows in orange in file 2021 KPP-MediaCAT Scope Source Sites)
   * if time allows: look at python crawler
