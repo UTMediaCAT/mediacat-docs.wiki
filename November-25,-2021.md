@@ -48,7 +48,6 @@ document the twitter crawler feature of expanding short urls, and push to master
 
 Has tried running a couple of times. Says it's still crawling but there are 100,000 files and this number hasn't changed. John will kill the process and we need to review the data. 
 
-
 ### Metascraper
 
 * Raiyan suggested a rework of the script without database, which John did, and got 7 out of 10 tried. Will try against a slightly larger sample and report back. Colin also used a library that made a call (a python library). This is the one he used: https://github.com/adbar/htmldate. Colin's script is in back-end utils. Not fully complete. 
@@ -75,10 +74,3 @@ https://twitter.com/IKershner/status/1278240798165872645
 - John to run some scripts on the output from al-monitor crawl after stopping the domain crawl to see if there are duplicates. If there are no duplicates, run through URL-finding utility script and then start the start post-processor on this data. 
 - John to run the new, database-free metascraper script against 10 jSON from the NYT crawl that have the date in the URL, and respond back about success rate. Share these JSON with Colin, who will run html date against the same sample so we can compare the success. 
 - John to delete old metascraper and commit new metascraper to utils folder for the post-processor. 
-
-
-
-
-
- * issue with postprocessor with distinct scope from crawler: from John's email: " especially where the cross-matching and output creation is done and I noticed that the ‘found_urls’ are never cross-referenced with the scope which is why the tweet in question is not included in referring ids in output.json. This is confirmed by the fact that all the tweets in the Haaretz CSV you sent to me earlier explicitly included “Haaretz” or “Ha’aretz” in the tweet text; since text aliases are matched, these tweets were included in output.json. Referrals coming via ‘found_urls’ in the tweets are only counted if the url was part of the crawled domain data."
-
