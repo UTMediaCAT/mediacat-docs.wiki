@@ -54,7 +54,7 @@ Has tried running a couple of times. Says it's still crawling but there are 100,
 
 * Colin:
 
-### CSV created from revised NYT twitter data
+Colin created the revised .csv and new stacked area chart. Could not find the python crawler (was in deprecated)
 
 
 ### Stacked Chart
