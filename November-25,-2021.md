@@ -54,18 +54,15 @@ Has tried running a couple of times. Says it's still crawling but there are 100,
 
 * Colin:
 
-Colin created the revised .csv and new stacked area chart. Could not find the python crawler (was in deprecated)
-
-
-### Stacked Chart
-
+Colin created the revised .csv and new stacked area chart. 
 
 ### Python Crawler
 
+Could not find the python crawler (was in deprecated). We found it here: https://github.com/UTMediaCAT/Voyage/blob/master-conversion/src/Crawler.py - be careful and ignore all front-end stuff. Uses this library: https://newspaper.readthedocs.io/en/latest/
 
-  * generate csv with information from revised NYT twitter data as discussed (ie with expanded short url)
-  * generate new stacked area chart (esp with rows in orange in file 2021 KPP-MediaCAT Scope Source Sites)
-  * if time allows: look at python crawler
+### Alejandro's scope document
+
+
 
 * Alejandro: scope document: up-to-date scope without problematic aliases (NRG, Globes, The Marker, etc)
   * see MVP: "The current updated scope is entitled “MediaCAT Updated Complete Scope” (ask for permission to access). It is the scope that should be used when running projects for Alejandro Paz’s research. Before running, the scope needs to be formatted for MediaCATL the relevant columns are A, B, D, P, Q, and R. The following columns can be converted into one column with spikes (|) between the terms: E, F, G, X, Y."
