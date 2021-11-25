@@ -36,6 +36,12 @@ https://twitter.com/IKershner/status/1278240798165872645
 * Possible future improvement - manage concurrent running of crawler and this utility script. 
 * Remaining task for John: What's causing the slow-down in the processing. 
 
+### The Twitter Output and the issue of the missing Domains
+
+There is no way to associate twitter links with domains so we can identify what is in scope. We need to determine how to go from listed URl to domain so that these aren't missing. 
+
+  * document the twitter crawler feature of expanding short urls, and push to master - script afterward is pushed, but not modification to crawler to do this at runtime. 
+
   * document the twitter crawler feature of expanding short urls, and push to master
   * update on the al-monitor crawl on Monday
   * do some research on metascraper, looking into what Jacqueline had come up with and seeing if there is some other way
@@ -54,4 +60,14 @@ https://twitter.com/IKershner/status/1278240798165872645
 https://twitter.com/IKershner/status/1278240798165872645
   * However, we don’t see a result for @halbfinger. 
   * Question: maybe retweets aren’t counted in result, only quote tweets? This actually makes sense.
+
+## Action Items 
+
+- John to work on issue of slow processing for Found URLs (utility script populating JSON)
+- John will look into getting the domain from link for twitter crawler to resolve issue of missing URLs
+
+
+
+
+ * issue with postprocessor with distinct scope from crawler: from John's email: " especially where the cross-matching and output creation is done and I noticed that the ‘found_urls’ are never cross-referenced with the scope which is why the tweet in question is not included in referring ids in output.json. This is confirmed by the fact that all the tweets in the Haaretz CSV you sent to me earlier explicitly included “Haaretz” or “Ha’aretz” in the tweet text; since text aliases are matched, these tweets were included in output.json. Referrals coming via ‘found_urls’ in the tweets are only counted if the url was part of the crawled domain data."
 
