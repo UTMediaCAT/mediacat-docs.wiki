@@ -40,11 +40,21 @@ https://twitter.com/IKershner/status/1278240798165872645
 
 There is no way to associate twitter links with domains so we can identify what is in scope. We need to determine how to go from listed URl to domain so that these aren't missing. 
 
-  * document the twitter crawler feature of expanding short urls, and push to master - script afterward is pushed, but not modification to crawler to do this at runtime. 
+### Unfurling or expanding Twitter crawls
 
-  * document the twitter crawler feature of expanding short urls, and push to master
-  * update on the al-monitor crawl on Monday
-  * do some research on metascraper, looking into what Jacqueline had come up with and seeing if there is some other way
+document the twitter crawler feature of expanding short urls, and push to master - script afterward is pushed, but not modification to crawler to do this at runtime. There is an issue with the Twint module blocking progress so we need to look at this. See issue: https://github.com/twintproject/twint/issues/1295#issuecomment-976092425
+
+
+### Update on the al-monitor crawl on Monday
+
+Has tried running a couple of times. Says it's still crawling but there are 100,000 files and this number hasn't changed. John will kill the process and we need to review the data. 
+
+
+### Metascraper
+
+Raiyan suggested a rework of the script without database, which John did, and got 7 out of 10 tried. 
+
+do some research on metascraper, looking into what Jacqueline had come up with and seeing if there is some other way
 
 * Colin:
   * generate csv with information from revised NYT twitter data as discussed (ie with expanded short url)
@@ -64,7 +74,11 @@ https://twitter.com/IKershner/status/1278240798165872645
 ## Action Items 
 
 - John to work on issue of slow processing for Found URLs (utility script populating JSON)
-- John will look into getting the domain from link for twitter crawler to resolve issue of missing URLs
+- John will look into getting the domain from link for twitter crawler to resolve issue of missing URLs 
+- John to run some scripts on the output from al-monitor crawl after stopping the domain crawl to see if there are duplicates. If there are no duplicates, run through URL-finding utility script and then start the start post-processor on this data. 
+- John to run the new, database-free metascraper script against 10 jSON from the NYT crawl that have the date in the URL, and respond back about success rate. 
+- John to delete old metascraper and commit new metascraper to utils folder for the post-processor. 
+
 
 
 
