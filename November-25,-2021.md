@@ -72,5 +72,5 @@ https://twitter.com/IKershner/status/1278240798165872645
 - John to work on issue of slow processing for Found URLs (utility script populating JSON)
 - John will look into getting the domain from link for twitter crawler to resolve issue of missing URLs 
 - John to run some scripts on the output from al-monitor crawl after stopping the domain crawl to see if there are duplicates. If there are no duplicates, run through URL-finding utility script and then start the start post-processor on this data. 
-- John to run the new, database-free metascraper script against 10 jSON from the NYT crawl that have the date in the URL, and respond back about success rate. Share these JSON with Colin, who will run html date against the same sample so we can compare the success. 
+- John to run the new, database-free metascraper script against 10 JSON from the NYT crawl that have the date in the URL, and respond back about success rate. Share these JSON with Colin, who will run html date against the same sample so we can compare the success. 
 - John to delete old metascraper and commit new metascraper to utils folder for the post-processor. 
