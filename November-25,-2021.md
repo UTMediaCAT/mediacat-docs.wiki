@@ -26,10 +26,16 @@ https://twitter.com/IKershner/status/1278240798165872645
 ## Meeting Notes
 
 * John:
-  * utility to add relevant urls from scope to "found_url"
-    * question: would we want a whole list of urls for each JSON file/node (article) or each row of csv (tweets)? Shouldn't the postprocessor decide which are relevant and which are not? 
-  * issue with postprocessor with distinct scope from crawler: from John's email: " especially where the cross-matching and output creation is done and I noticed that the ‘found_urls’ are never cross-referenced with the scope which is why the tweet in question is not included in referring ids in output.json. This is confirmed by the fact that all the tweets in the Haaretz CSV you sent to me earlier explicitly included “Haaretz” or “Ha’aretz” in the tweet text; since text aliases are matched, these tweets were included in output.json. Referrals coming via ‘found_urls’ in the tweets are only counted if the url was part of the crawled domain data."
-    * example in email
+
+### The Crawler and the issue of the missing Found URLs
+
+* We want the crawlers (both the twitter and domain crawler) to add all found URLs to 'found URL key' and then the post-processor will organize it. 
+* Script is complete and running. Will run after crawled data. It was a bit more complicated than he thought. Checked against lost items and seems to be working. After you keep it running for a while it slows down, so needs to be restarted periodically (another script does this automatically). Most JSONs are done but the last 300 are taking too long, so John needs to check this out. 
+* Push to Media-cat Back end (post-processor) so it would be a process that would run prior to the post processor. 
+* Utilities folder of post-processor to be run on crawler data prior to post-processing. 
+* Possible future improvement - manage concurrent running of crawler and this utility script. 
+* Remaining task for John: What's causing the slow-down in the processing. 
+
   * document the twitter crawler feature of expanding short urls, and push to master
   * update on the al-monitor crawl on Monday
   * do some research on metascraper, looking into what Jacqueline had come up with and seeing if there is some other way
