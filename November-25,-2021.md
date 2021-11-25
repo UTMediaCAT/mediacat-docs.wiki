@@ -84,3 +84,5 @@ https://twitter.com/IKershner/status/1278240798165872645
 - John to run some scripts on the output from al-monitor crawl after stopping the domain crawl to see if there are duplicates. If there are no duplicates, run through URL-finding utility script and then start the start post-processor on this data. 
 - John to run the new, database-free metascraper script against 10 JSON from the NYT crawl that have the date in the URL, and respond back about success rate. Share these JSON with Colin, who will run html date against the same sample so we can compare the success. 
 - John to delete old metascraper and commit new metascraper to utils folder for the post-processor. 
+- Colin to document and commit his .csv processing script to a utils folder in the Front-End repository
+- Colin to look at the work involved in running this python crawler again: https://github.com/UTMediaCAT/Voyage/blob/master-conversion/src/Crawler.py 
