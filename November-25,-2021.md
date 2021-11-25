@@ -60,6 +60,8 @@ Colin created the revised .csv and new stacked area chart.
 
 Could not find the python crawler (was in deprecated). We found it here: https://github.com/UTMediaCAT/Voyage/blob/master-conversion/src/Crawler.py - be careful and ignore all front-end stuff. Uses this library: https://newspaper.readthedocs.io/en/latest/
 
+It may be worthwhile to utilize this crawler IF there is good coverage in the library for the domains in the scope. 
+
 ### Alejandro's scope document
 
 
@@ -82,4 +84,5 @@ https://twitter.com/IKershner/status/1278240798165872645
 - John to run the new, database-free metascraper script against 10 JSON from the NYT crawl that have the date in the URL, and respond back about success rate. Share these JSON with Colin, who will run html date against the same sample so we can compare the success. 
 - John to delete old metascraper and commit new metascraper to utils folder for the post-processor. 
 - Colin to document and commit his .csv processing script to a utils folder in the Front-End repository
-- Colin to look at the work involved in running this python crawler again: https://github.com/UTMediaCAT/Voyage/blob/master-conversion/src/Crawler.py 
+- Colin to look at the work involved in running this python crawler again: https://github.com/UTMediaCAT/Voyage/blob/master-conversion/src/Crawler.py particularly the underlying library. What would it take to refactor or redevelop this crawler, and what benefits would it bring to the project. One key piece is understanding the domains supported by the library and how many of those appear in Alejandro's scope. See documentation here: https://newspaper.readthedocs.io/en/latest/
+
