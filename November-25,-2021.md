@@ -15,6 +15,7 @@
 
 * Alejandro: scope document: up-to-date scope without problematic aliases (NRG, Globes, The Marker, etc)
   * see MVP: "The current updated scope is entitled “MediaCAT Updated Complete Scope” (ask for permission to access). It is the scope that should be used when running projects for Alejandro Paz’s research. Before running, the scope needs to be formatted for MediaCATL the relevant columns are A, B, D, P, Q, and R. The following columns can be converted into one column with spikes (|) between the terms: E, F, G, X, Y."
+  * question about how to see the results?
 
 ## Questions from looking at results:
 * The following tweet was retweeted by another NYT journalist (within our crawl scope), @halbfinger:
