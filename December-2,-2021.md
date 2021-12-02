@@ -60,4 +60,7 @@
 * Colin will produce a CSV with all the tweets with in-scope citations from NYT twitter data: some headings will be name of source, date, found_url (if included), name of twitter user (from NYTimes Twitter handle spreadsheet tab), and then any twitter counts (like likes or retweets).
 * John will look at whether it's possible to include as many data points as possible in output (e.g., like counts, re-tweet counts, etc). 
 * John will look at whether it's possibele to change the postprocessor to place relevant tweets directly in output (as opposed to interest.output)
+* Alejandro will write an email to Kirsta et al about possibility of multiprocessing
+* Alejandro will send a list of sites for domain crawling to John
+* Alejandro will talk to Shengsong about meeting up with team or with John in prep for next semester.
 
