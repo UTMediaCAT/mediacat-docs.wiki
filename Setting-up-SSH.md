@@ -7,7 +7,7 @@
   * alternatively you can use putty and filezilla, but if you can use wsl2 use it
 
 # Creating ssh key
-* Google how to generate an ssh key pair
+* use command `ssh-keygen` and follow instructions
 * https://docs.oracle.com/cd/E19683-01/806-4078/6jd6cjru7/index.html
 * run `ls ~/.ssh/` you should see `id_rsa.pub` key there
 
