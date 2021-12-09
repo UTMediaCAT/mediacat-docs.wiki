@@ -17,7 +17,7 @@
 
 * John committed utility for title 
 * John ran postprocessor on almonitor.com crawl and sent to Colin, who will process it. Note that this is taking some time and Colin will be reviewing this. 
-* test metascraper vs html-date on 972mag.com almonitor.com articles. Tested both on NY times. Metascraper was wrong 60% of the time. html-date was much better but it works with the URL. So, we tried it on the domains that don't include date in URL, and on 972 metascraper got 3 perfectly, and 7 within two days. HTML date for 972mag it got 90% correct and then was wrong on all of almonitor.com.
+* test metascraper vs html-date on 972mag.com almonitor.com articles. Tested both on NY times. Metascraper was wrong 60% of the time. html-date was much better but it works with the URL. So, we tried it on the domains that don't include date in URL, and on 972 metascraper got 3 perfectly, and 7 within two days. HTML date for 972mag it got 90% correct and then was wrong on all of almonitor.com. Kirsta suggests we look into the https://newsapi.org/s/google-news-api to see if it's viable to use the google API to bring back dates. 
 
 
 * colin will look at python crawler with different domains, including aljazeerah.info
