@@ -10,6 +10,9 @@
 # Setting up SSH
 * [[Setting up SSH]]
 
+# Transferring files between instances
+* [[Transferring files between instances]]
+
 # Meeting Notes
 
 ## 2021 Notes
