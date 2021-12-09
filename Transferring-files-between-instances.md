@@ -15,6 +15,6 @@ Instead its better to work on one of our instances (for ex arbutus). Follow the 
 To transfer a file from Graham to Arbutus, first ssh into Arbutus. Then in arbutus enter the following commands
 `scp root@199.241.167.146:[path to file on graham] [destination on arbutus]`
 
-You will be prompted for a password. In the case of Arbutus the password is `arbutus`
+You will be prompted for a password. In the case of Arbutus the password is `arbutus` [[Setting up SSH]]
 
 If the instance you want to work with is not on this page, you can follow the steps on 
