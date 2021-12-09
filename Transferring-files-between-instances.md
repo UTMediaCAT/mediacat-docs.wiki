@@ -10,7 +10,7 @@ Instead its better to work on one of our instances (for ex arbutus). Follow the 
 ## Arbutus
 * ip: 206.12.91.146
 * user: root
-* password: graham
+* password: arbutus
 
 To transfer a file from Graham to Arbutus, first ssh into Arbutus. Then in arbutus enter the following commands
 
