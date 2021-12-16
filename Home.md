@@ -54,6 +54,7 @@
 * [[November 25, 2021]]
 * [[December 2, 2021]]
 * [[December 9, 2021]]
+* [[December 16, 2021]]
 
 ## 2020 Notes
 
