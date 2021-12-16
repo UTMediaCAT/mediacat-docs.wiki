@@ -22,7 +22,7 @@
   * with 5 different crawls, we were able to crawl approx 35,000 urls a day, some sites are slower, and no connection between the crawls
     * so this crawl strategy can work for smaller sites
 
-*al-monitor:
+* al-monitor:
   * deleting in-domain urls would take some doing, look at in the new year
   * preparing the CSV is very time-consuming: processing 1 row can take 1 second
     * Colin: will look at speeding it up in the new year (for example, splitting multiple processes)
@@ -30,6 +30,7 @@
     * current requested csv is still being processed
   * John changed (liek Twitter crawl) and put in the found_url, and now the post-processor is finding way more relevant references
 
+# Utils update
 * found_url script pushed to utils folder in mediacat-backend: 
   * John pushed and documented
 
