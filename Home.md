@@ -18,6 +18,9 @@
 
 # Meeting Notes
 
+  ## 2022 Notes
+* [[January 6, 2022]]
+
 ## 2021 Notes
 * [[January 05, 2021]]
 * [[January 14, 2021]]
