@@ -7,6 +7,7 @@
   * would be great to crawl NYTimes.com
   * John confirmed that several crawls can occur on the same instance, and now just need to see if possible to crawl one domain with several processes
 * optimizing CSV preparation (see https://github.com/UTMediaCAT/mediacat-docs/wiki/December-16%2C-2021) 
+  * CSV format? better to have separate, smaller files? 
 * security issues from Compute Canada:
   * If you have not applied OS updates recently, make time to schedule an outage of your instance to apply operating system and application updates.
   * Review your security group rules and lock down access to services to as few remote IP prefixes as possible.
