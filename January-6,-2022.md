@@ -15,3 +15,4 @@
   * Delete cloud instances you are no longer using/maintaining as those pose a security risk and are consuming valuable resources.
 * issues with al-monitor crawl, see: https://docs.google.com/document/d/1_306LFgJb0SheUyjN0vHwecaSHy93ntVfT68hABMKYM/edit#heading=h.rjswpmbmsyoa
 
+
