@@ -15,8 +15,7 @@
 #### Tunneling
 * Once you've generated your ssh keys click `Tunneling` then click `New SSH tunnel`
 * for `<Forwarded port>` enter `8888`
-* for `<SSH server>` enter `199.241.167.146`
-    * this is for graham if its on another sever enter the server's public ip addresss
+* for `<SSH server>` enter the ip address in the google doc below
 * for `<SSH login>` enter `root`
 * for `<SSH port>` enter `22` or you can leave blank
 * for `<Remote server>` enter `127.0.0.1`
