@@ -1,18 +1,18 @@
-# Prerequisites
-* Linux, Mac
-  * none
-* Windows 
-  * install [wsl2](https://www.omgubuntu.co.uk/how-to-install-wsl2-on-windows-10)
-    * this is basically a linux vm for windows
-  * alternatively you can use putty and filezilla, but if you can use wsl2 use it
+# Windows 
+* Install Mobaxterm [Here](https://mobaxterm.mobatek.net/download-home-edition.html)
+* Click `tools` then `MobaKeyGen`
+* Click `generate`
+* Move your mouse over the blank space to generate randomness (dont ask me why)
+* Then enter a passphase and enter it again to confirm (make sure you dont forget it)
+* Finally click save `private key` and afterwards save `public key`. (Make sure you keep your private and public key is a safe place)
 
-# Creating ssh key
+# Linux and mac
 * use command `ssh-keygen` and follow instructions
 * https://docs.oracle.com/cd/E19683-01/806-4078/6jd6cjru7/index.html
 * run `ls ~/.ssh/` you should see `id_rsa.pub` key there
 
 # Adding public key to server
-* Provide your id_rsa.pub the person who has ssh access to the server ( we'll call this person admin)
+* Provide your public key (id_rsa.pub) to the person who has ssh access to the server ( we'll call this person admin)
 * Ask admin to run the following commands
 
   `scp [path to id_rsa.pub] user@remote.example.com:/tmp/id_rsa.pub`
