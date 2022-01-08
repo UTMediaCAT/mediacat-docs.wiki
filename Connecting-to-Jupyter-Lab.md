@@ -43,4 +43,4 @@
 
 ## Google Doc
 * ask the owner to give you access
-* [Link to google doc]()
+* [Link to google doc](https://docs.google.com/document/d/1fyLm5AKwlvRbGuHQWboLY0HdkufLWsqT8C11e4Q2yR0)
