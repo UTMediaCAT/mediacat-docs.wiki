@@ -7,14 +7,11 @@
 * Developer Documentation is linked in the [readme](https://github.com/UTMediaCAT/mediacat-docs/blob/master/README.md)
 * [Sample CSV scope input/output](https://docs.google.com/spreadsheets/d/1DJfiLT7XGL0XXttp8q0BKRZkn6swWAQ74gdlcaYG3CI/edit?usp=sharing)
 
-# Setting up SSH
-* [[Setting up SSH]]
+# [[Setting up SSH]]
 
-# Connecting to Jupyter Lab
-* [[Connecting to Jupyter Lab]]
+# [[Connecting to Jupyter Lab]]
 
-# Transferring files between instances
-* [[Transferring files between instances]]
+# [[Transferring files between instances]]
 
 # 2021 Overview
 [Here](https://gist.github.com/johnguirgis/a96630c6e1d83b2d5ea2c071600abfd7) are some notes that summarize some of the work done in the Summer & Fall of 2021 and that may be useful for onboarding new developers.
