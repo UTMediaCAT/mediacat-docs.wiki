@@ -2,15 +2,8 @@ A lot of our json files are massive so downloading them to your own machine migh
 
 Instead its better to work on one of our instances (for ex arbutus). Follow the instructions below to transfer files between instances.
 
-## Graham
-* ip: 199.241.167.146
-* user: root
-* password: graham
-
-## Arbutus
-* ip: 206.12.91.146
-* user: root
-* password: arbutus
+## [Google Doc with ips and passwords](https://docs.google.com/document/d/1fyLm5AKwlvRbGuHQWboLY0HdkufLWsqT8C11e4Q2yR0)
+* ask owner for permission
 
 To transfer a file from Graham to Arbutus, first ssh into Arbutus. Then in arbutus enter the following commands
 
