@@ -1,7 +1,7 @@
 # Compute Canada Guide
 This is an guide help you to use Compute Canada resources.
 
-The video [here](https://www.youtube.com/watch?v=JFFlkPrGFbM&list=WL&index=1&t=854s) is also really helpful.
+The [video](https://www.youtube.com/watch?v=JFFlkPrGFbM&list=WL&index=1&t=854s) and [documentation](https://docs.computecanada.ca/wiki/Cloud_Quick_Start) are also helpful.
 
 # Overview
 There are two clouds, **Graham Cloud** and **East Cloud**.
@@ -22,7 +22,9 @@ Access Graham Cloud [here](https://graham.cloud.computecanada.ca/)
 
 This Cloud can have **maximum 10 instances** (*if there is enough VCPUs & RAM left*), **64 VCPUs**, **240GB RAM**, and **11.7TB volume**
 
-Now it have only one instance - **RefactoredMediacat**. It take 40 VCPUs and all 240GB RAM. **So there are 24 unused VCPUs**.
+Now it have only one instance - **RefactoredMediacat**. It take **40 VCPUs**, all **240GB RAM** and attached to **(30 + 10000) GiB Volume**. There are 24 unused VCPUs.
+
+More detail about Volume can be found in the Volume section below
 
 
 
@@ -35,7 +37,9 @@ Access East Cloud [here](https://east.cloud.computecanada.ca/)
 
 This Cloud can have **maximum 3 instances** (*if there is enough VCPUs & RAM left*), **12 VCPUs**, **45GB RAM**, and **1000GB volume**
 
-Now it have three instances - **Instance1, 2 & 3**. Each takes 4 VCPUs and 15GB RAM. 
+Now it have three instances - **Instance1, 2 & 3**. Each takes **4 VCPUs**, **15GB RAM** and attached to **200GiB Volume**. 
+
+More detail about Volume can be found in the Volume section below
 
 ## Instance
 This is the **RefactoredMediacat** instance in **Graham Cloud**. As an example to demonstrate useful information about instance.
@@ -55,3 +59,28 @@ This is the **RefactoredMediacat** instance in **Graham Cloud**. As an example t
   You can choose the flavor when set up the instance.
   
   Notice you cannot choose flavor use more VCPUs or RAM than VCPUs and RAM left in your Cloud.
+
+## Volume
+1. Login East Cloud, Select volumes in the sidebar, you should see something similar to the image below:
+
+<img width="1415" alt="Screen Shot 2022-01-10 at 2 33 09 PM" src="https://user-images.githubusercontent.com/78982364/148827911-0974f07d-0a48-4f51-a210-b080164d5091.png">
+
+Using Volume 3 as an example, Volume 3 is attached to Instance 3 under **Attached To** and it is **200GB**. This means Instance 3 can use the 200GB Volume called Volume 3. 
+
+You can select the amount of Volume you want to attach to the instance when create the instance, more instructions can be found [here](https://docs.computecanada.ca/wiki/Cloud_Quick_Start)
+
+Notice there are three Volumes here and hold total **600GB** over **1000GB** **Volume Storage**. 
+
+2. Select Snapshots under Volumes in the sidebar, you should see something similar here:
+
+<img width="1150" alt="Screen Shot 2022-01-10 at 2 53 10 PM" src="https://user-images.githubusercontent.com/78982364/148830150-450bd828-0d51-4cd1-8691-762ad8faa43d.png">
+
+This is a Snapshot of Volume 1, so it also hold **200GB Volume Storage**. 
+
+3. So select Compute then Overview in the sidebar looks like this:
+
+<img width="782" alt="Screen Shot 2022-01-10 at 2 49 31 PM" src="https://user-images.githubusercontent.com/78982364/148829655-c876e23d-8588-40c6-b13a-72f02e45d61b.png">
+
+Note this diagram only reflect how many Volume storage are reserved for instances, not the actual volume used when running the process. It is useful when create new instance or snapshot.
+
+You should use `df -kh` to see the actual usage, more information can be found [here](https://www.tecmint.com/how-to-check-disk-space-in-linux/)
