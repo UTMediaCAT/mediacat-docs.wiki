@@ -13,8 +13,6 @@ Here is an map of the two Clouds:
 1. ### Graham Cloud
 Graham Cloud is the bigger one among two.
 Access Graham Cloud [here](https://graham.cloud.computecanada.ca/)
-  - Login id: pazaleja
-  - Pwd: VyZ1hnmlCVjNaKxy
 
 
 
@@ -30,8 +28,6 @@ More detail about Volume can be found in the Volume section below
 
 2. ### East Cloud
 Access East Cloud [here](https://east.cloud.computecanada.ca/)
-  - Login id: pazaleja
-  - Pwd: VyZ1hnmlCVjNaKxy
   
 <img width="510" alt="Screen Shot 2022-01-08 at 11 24 26 PM" src="https://user-images.githubusercontent.com/78982364/148669363-311fbdf8-2908-416e-8757-0d7b8794bc03.png">
 
