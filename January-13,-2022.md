@@ -26,6 +26,7 @@
 # Jupyter hub on compute canada:
 * Colin has ported over the old script to convert postprocessed results to spreadsheet (either csv or excel, other formats too) for export
 * Colin will also port over the visualization scripts
+* Colin produced a short [document](https://github.com/UTMediaCAT/mediacat-docs/wiki/Connecting-to-Jupyter-Lab) to connect to Jupyter
 * Colin also produced an excel spread sheet with all the relevant citations into a column called citations, should also include text alias
 * Colin will adapt the script to allow for either enumerating citations in distinct rows for a given URL-story (such that the URL-story will appear in multiple rows in the results), or else aggregating all citations into one cell for that given URL-story (such that the URL-story will appear only in one row in the results)
 
@@ -33,6 +34,7 @@
 * some of the strange rows that Alejandro noted are probably due to large spaces within the "plain text" of the results, which are being interpreted as separate rows in conversion process
 
 # Compute Canada: 
+* Shengsong produced a [map](https://github.com/UTMediaCAT/mediacat-docs/wiki/Compute-Canada-Overview) of resources
 * benchmark speed for new domain crawler: 12,314 urls in 24 hours
   * will see how it works over a few days
 * tried to run two crawlers on one instance -- ends up using a lot of secondary resources
