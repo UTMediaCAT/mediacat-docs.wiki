@@ -13,12 +13,15 @@
 
 # List of commands for Jupyter:
 * organize by column
-* scroll through results
-* delete rows with particular regex (e.g., see the landing pages of al-monitor crawl)
+* export to spreadsheet format
+* include actual hyperlink or text alias found (see below)
 * filter by certain results (e.g., Haaretz or other)
+* import (modified) spreadsheet for visualization or other
+* visualization
 
- ## Still needed in results
-* actual hyperlink or text alias found
+* some of these commands would be better to do as exported in excel or other application:
+  * scroll through results
+  * delete rows with particular regex (e.g., see the landing pages of al-monitor crawl)
 
 # Jupyter hub on compute canada:
 * Colin has ported over the old script to convert postprocessed results to spreadsheet (either csv or excel, other formats too) for export
