@@ -19,3 +19,9 @@
 
  ## Still needed in results
 * actual hyperlink or text alias found
+
+# Jupyter hub on compute canada:
+* Colin has ported over the old script to convert postprocessed results to spreadsheet (either csv or excel, other formats too) for export
+* Colin will also port over the visualization scripts
+* Colin also produced an excel spread sheet with all the relevant citations into a column called citations, should also include text alias
+* Colin will adapt the script to allow for either enumerating citations in distinct rows for a given URL-story (such that the URL-story will appear in multiple rows in the results), or else aggregating all citations into one cell for that given URL-story (such that the URL-story will appear only in one row in the results)
