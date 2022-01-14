@@ -57,6 +57,11 @@ This is the **RefactoredMediacat** instance in **Graham Cloud**. As an example t
   You can choose the flavor when set up the instance.
   
   Notice you cannot choose flavor use more VCPUs or RAM than VCPUs and RAM left in your Cloud.
+  
+  You can also resize the flavor:
+
+  <img width="1438" alt="Screen Shot 2022-01-14 at 8 17 21 AM" src="https://user-images.githubusercontent.com/78982364/149521408-428586c4-2a31-4bd9-937e-7281c995e5bc.png">
+
 
 ## Volume
 1. Login East Cloud, Select volumes in the sidebar, you should see something similar to the image below:
