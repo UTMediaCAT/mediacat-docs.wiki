@@ -6,6 +6,8 @@ The [video](https://www.youtube.com/watch?v=JFFlkPrGFbM&list=WL&index=1&t=854s) 
 # Overview
 There are two clouds, **Graham Cloud** and **East Cloud**.
 
+**Note this Map only reflect how many resources are reserved for instances, not the actual resources used when running the process. It is useful when create new instance or snapshot.**
+
 Here is an map of the two Clouds:
 
 ![ComputeCanada Instance Diagram.pdf](https://github.com/CharlesXu123/mediacat/files/7832381/ComputeCanada.Instance.Diagram.pdf)
