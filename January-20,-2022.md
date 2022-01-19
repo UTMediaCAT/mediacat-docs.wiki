@@ -21,5 +21,7 @@
   * also look at Apify & Twitter API 
      * does the Twitter API have a cost associated? 
   * Other new twitter crawlers out there? 
-
+* academic research account:
+  * archive search limit is 500 per request, see [here](https://developer.twitter.com/en/docs/twitter-api/tweets/search/introduction)
+  * developer TOS [here](https://developer.twitter.com/en/developer-terms/agreement-and-policy)
 
