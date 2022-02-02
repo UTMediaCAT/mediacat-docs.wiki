@@ -1,12 +1,14 @@
-# Windows 
-* Install Mobaxterm [Here](https://mobaxterm.mobatek.net/download-home-edition.html)
-* Click `tools` then `MobaKeyGen`
-* Click `generate`
-* Move your mouse over the blank space to generate randomness (dont ask me why)
-* Then enter a passphase and enter it again to confirm (make sure you dont forget it)
-* Finally click save `private key` and afterwards save `public key`. (Make sure you keep your private and public key is a safe place)
+# Generating SSH keypair 
+## Windows 
+* Go to this site https://8gwifi.org/sshfunctions.jsp
+* For passphrase enter a password (you need to remember this)
+* Choose RSA key size 1024
+* Click `Generate SSH keys`
+* You can either email the keys to yourself 
+* or copy paste the private key and save it to a file on your computer, same with public key
+* In the end you should have one file containing the private key and one file containing the public key (make sure you save them in a safe spot)
 
-# Linux and mac
+## Linux and mac
 * use command `ssh-keygen` and follow instructions
 * https://docs.oracle.com/cd/E19683-01/806-4078/6jd6cjru7/index.html
 * run `ls ~/.ssh/` you should see `id_rsa.pub` key there
