@@ -19,7 +19,7 @@ Login to Compute Canada UI with password [here](https://github.com/UTMediaCAT/me
 
 `OS volume` stored the OS, it includes /tmp. `Mediacat_storage` stores all important crawler data and the whole OS Backup in `/media/data/Backup`.
 
-Check this [page]() for more instruction on backup.
+Check this [page](https://github.com/UTMediaCAT/mediacat-docs/wiki/backup-OS) for more instruction on backup.
 
 1. Click the `dropdown bar` beside `Edit Volume` for `Mediacat_storage`.
 
