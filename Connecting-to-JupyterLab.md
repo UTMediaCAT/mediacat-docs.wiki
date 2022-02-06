@@ -5,12 +5,7 @@
 * Install Mobaxterm [Here](https://mobaxterm.mobatek.net/download-home-edition.html)
 * choose the installer edition
 #### Generating ssh keys
-* Click `tools` then `MobaKeyGen`
-* Click `generate`
-* Move your mouse over the blank space to generate randomness (dont ask me why)
-* Then enter a passphase and enter it again to confirm (make sure you dont forget it)
-* Finally click save `private key` and afterwards save `public key`. (Make sure you keep your private and public key is a safe place)
-* Give your public key to someone who has access to `graham` or where ever the jupyter lab server is located
+* Follow the Generating SSH Keys instructions here [[Connecting to SSH]]
 
 #### Tunneling
 * Once you've generated your ssh keys click `Tunneling` then click `New SSH tunnel`
