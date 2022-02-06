@@ -5,7 +5,7 @@
 * Install Mobaxterm [Here](https://mobaxterm.mobatek.net/download-home-edition.html)
 * choose the installer edition
 #### Generating ssh keys
-* Follow the Generating SSH Keys instructions here [[Setting up SSH]]
+* Follow the Generating SSH Keys instructions in [[Setting up SSH]]
 
 #### Tunneling
 * Once you've generated your ssh keys click `Tunneling` then click `New SSH tunnel`
