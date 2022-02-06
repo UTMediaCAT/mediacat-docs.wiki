@@ -13,6 +13,6 @@
     - `./run_jupyterlab.sh`
 - copy paste the link into the mediacat server notes doc
     - [[Mediacat Server Notes]]
-- finally detatch the screen
+- finally detach the screen
     - `ctrl + a, then d`
 
