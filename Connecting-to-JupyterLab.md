@@ -1,4 +1,4 @@
-# Connecting to Jupyter lab
+# Connecting to JupyterLab
 
 ## Windows
 #### Software
