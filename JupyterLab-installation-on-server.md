@@ -19,3 +19,6 @@
     - `chmod u+x $VIRTUAL_ENV/bin/jupyterlab.sh`
 - Start JupyterLab
     - [[Starting JupyterLab]]
+## Notes
+- See this [documentation](https://docs.computecanada.ca/wiki/Advanced_Jupyter_configuration) for more information
+- Please update the docs if this process changes
