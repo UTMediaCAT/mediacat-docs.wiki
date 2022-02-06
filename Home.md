@@ -11,7 +11,7 @@
 
 # [[Setting up SSH]]
 
-# [[Connecting to Jupyter Lab]]
+# [[JupyterLab]]
 
 # [[Transferring files between instances]]
 
