@@ -1,3 +1,3 @@
 # Pages
-- [[Starting JupyterLab
+- [[Starting JupyterLab]]
 - [[Connecting to Jupyterlab]]
