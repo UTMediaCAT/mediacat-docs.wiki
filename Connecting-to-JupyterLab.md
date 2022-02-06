@@ -24,6 +24,7 @@
 * go to http://127.0.0.1:8888/lab?token=
 * after the `=` put the token found in the google doc below. This will change whenever the server is restarted
 * If Jupyter notebooks loads, congrats you've done it!
+* Tip: you can bookmark `http://127.0.0.1:8888` for easy access the next time. The token is only required the first time.
 
 ## Linux and mac
 #### Generating ssh keys
