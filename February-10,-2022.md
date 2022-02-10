@@ -29,10 +29,12 @@
 * Colin: agree, for jupyterlab analysis easier if has same output format
 * problem with postprocessor - 
 * what about linkages between two data sets: when url-article is cited in tweet or tweet in url-article
-*  
-
+* need to think this question through more 
 
 # Action Items
+* Shengsong and Alejandro will meet to discuss postprocessor and its goals
+* Shengsong will develop reader for scope to start Twitter crawl
+* Colin will commit csv processing to media back-end repo
 
 # Backburner
 * udpating postprocessor category names and adding "title" of URL-article
