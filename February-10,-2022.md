@@ -10,3 +10,4 @@
 
 # Backburner
 * udpating postprocessor category names and adding "title" of URL-article
+* re-do small domain crawl
