@@ -6,6 +6,7 @@
 * The Slack for this project is teammediacat.slack.com
 * Developer Documentation is linked in the [readme](https://github.com/UTMediaCAT/mediacat-docs/blob/master/README.md)
 * [Sample CSV scope input/output](https://docs.google.com/spreadsheets/d/1DJfiLT7XGL0XXttp8q0BKRZkn6swWAQ74gdlcaYG3CI/edit?usp=sharing)
+* [data stored in MediaCat Instances](https://docs.google.com/document/d/1hCOCtJwJ1zCYdt5-X6Td1WN4Vvx2vJXVriaEoPHQiKE/edit?usp=sharing)
 
 # [[Mediacat Server Notes]]
 
