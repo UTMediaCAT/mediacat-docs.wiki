@@ -31,13 +31,14 @@
     * info about image reference is there, but will put on back burner
   * does not include a column for article title, which we will include
 * Changes to postprocessor column names:
- * change the name of "url or alias text" to "url"
- * change the name of "name/title" to "name"
- * change the name of "citation name/title" to "citation name"
+  * change the name of "url or alias text" to "url"
+  * change the name of "name/title" to "name"
+  * change the name of "citation name/title" to "citation name"
 * New terminology:
- * MediaCAT takes 2 kinds of scope:
+  * MediaCAT takes 2 kinds of scope:
    1. crawl_scope = a set of domains (for the domain crawler) and/or twitter accounts (for the twitter API crawler) to be crawled 
    2. citation_scope = the scope of news sites and twitter accounts which the user wants the postprocessor to find in the crawled data; this is inputted into the postprocessor
+  * Crawl scope and citation scope can be different or the same depending on the needs of the user.
 
 # Twitter API crawl
 * Shengsong read through the crawl but has not yet had a chance to begin coding
