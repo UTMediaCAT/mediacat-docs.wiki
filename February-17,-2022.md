@@ -4,6 +4,10 @@
 * Shengsong will develop reader for scope to start Twitter crawl
 * Colin will commit csv processing to media back-end repo
 
+# Commiting csv processing
+* Here is the committed repo: https://github.com/UTMediaCAT/mediacat-backend/tree/master/csv_processing
+
+
 
 # Action Items
 
