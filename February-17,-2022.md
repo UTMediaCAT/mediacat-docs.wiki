@@ -54,3 +54,4 @@
 * re-do small domain crawl
 * finish documenting where different data are on our server
 * finding language function
+* image_reference function
