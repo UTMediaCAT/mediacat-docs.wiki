@@ -3,6 +3,7 @@
   * readability & domain crawler errors
     * question: last spreadsheet only 800 rows
   * heap memory error
+* documenting two scopes on padlet & update the list of keys provided on JSON export from the post-processor
 * Puppeteer update? 
 * need to do full re-crawl of al-monitor?
 * Twitter API crawl 
