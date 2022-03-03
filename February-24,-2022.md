@@ -48,7 +48,7 @@
 
 # Backburner
 * Benchmarking 
-* puppeteer update
+* puppeteer update: 2.2 and we have 1.5, take 2-3 days
 * re-do small domain crawl
 * finish documenting where different data are on our server
 * finding language function
