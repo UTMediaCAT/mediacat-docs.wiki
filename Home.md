@@ -37,6 +37,7 @@
 * [[February 17, 2022]]
 * [[February 24, 2022]]
 * [[March 3, 2022]]
+* [[March 10, 2022]]
 
 ## 2021 Notes
 * [[January 05, 2021]]
