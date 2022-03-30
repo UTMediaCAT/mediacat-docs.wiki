@@ -8,7 +8,11 @@ Use `df -kh` to check usage of `/tmp`. You should see something similar to this:
 
 Usually /tmp is stored under /dev/vda1, you can verify this with `df -kh /tmp`.
 
-The /tmp usage in the above example is 33% (26G/78G). If it reach 100% when running an crawler, consider increase /tmp size by rebuilding the instance.
+The /tmp usage in the above example is 33% (26G/78G). If it reach 100% when running an crawler, consider clean up /tmp or increase /tmp size by rebuilding the instance.
+# Clean /tmp
+Use this command `sudo find /tmp -type f -atime +10 -delete` to clean up /tmp regularly. 
+
+It will delete all files in /tmp that has not been accessed for more than 10 days. Change `+10` to delete more recent /tmp files.
 # Rebuilding Instance
 
 **NOTE!!! Always do some test in Arbutus Cloud before you make any change to a major Instance!!!**
