@@ -2,10 +2,12 @@
 * work on headless browser URL expander
 * Twitter embed issue
 * code cleanup on D3 vector diagram
-* re-do the KPP postprocessing
-* restart WaPo/Foxnews twitter crawl
-* restart the postprocessing of NYT politics archive 
-* send new graphs for KPP data
+* Israeli news site crawl
+
+# Israeli news site crawl
+* look at scope together
+* what about news site URLs that no longer exist?
+* what about preceding website or backslash website urls?
 
 # Headless Browser URL Expander
 
@@ -13,7 +15,10 @@
 
 # Visualization environment
 
-# Crawls
+# Crawls & Postprocessing
+* re-do the KPP postprocessing
+* restart WaPo/Foxnews twitter crawl
+* restart the postprocessing of NYT politics archive 
 
 # Backburner
 * Apify pre-navigation: probably need a blacklist for each domain, but could look into it in the future
