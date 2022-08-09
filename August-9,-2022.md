@@ -11,8 +11,26 @@
 * make meeting week of Aug 29th?
 
 # New URL expander
+* basically done, based on domain crawler, should be good - only test remaining is to see if it will flagged
+* however, GET request isn't that unusual: too many 
+* any way to get unshortened url from Twitter API - not a lot of documentation on this
+* create an issue with Twitter API to see what they say
+
+# Storage issue:
+* possible to r-sync to smaller instance to free up storage
+* mount the larger storage to the larger instance
+* storage volumes can be attached or de-attached, it's possible to connect both server instances to the larger storage.
+* if this works, re-start Guardian crawl and WaPo/Foxnews twitter crawl
 
 # Visualization environment
+
+# Crawl
+* small domain crawl: 1.8 million
+
+# Action Items
+* attach large instance to large storage, and if works, re-start Guardian crawl and WaPo/Foxnews twitter crawl
+* once a week in August: check that crawls are functioning
+* 
 
 # September Action
 * IMPORTANT FOR Sept: change storage distribution
