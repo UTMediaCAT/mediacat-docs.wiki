@@ -8,6 +8,7 @@
 * look at scope together
 * what about news site URLs that no longer exist?
 * what about preceding website or backslash website urls?
+* save these questions for September
 
 # Headless Browser URL Expander
 * testing new headless browser -- should be done this week
