@@ -10,7 +10,7 @@
 
 # Installation
 
-* Include links to code that needs to be installed
+* Include links to code that needs to be installed (and relevant repositories)
 * Requirements (including software and memory)
 
 # User Guide
