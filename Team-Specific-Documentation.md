@@ -8,6 +8,7 @@
 * [[tmp issue and Rebuild Instance]]
 * [Compute Canada Map](https://github.com/UTMediaCAT/mediacat-hidden/blob/main/ComputeCanadaOverview.md)
 * [data stored in MediaCat Instances](https://docs.google.com/document/d/1hCOCtJwJ1zCYdt5-X6Td1WN4Vvx2vJXVriaEoPHQiKE/edit?usp=sharing)
+* [Coding Standards](https://github.com/UTMediaCAT/mediacat-docs/blob/master/coding_standards.md)
 
 # 2021 Overview
 [Here](https://gist.github.com/johnguirgis/a96630c6e1d83b2d5ea2c071600abfd7) are some notes that summarize some of the work done in the Summer & Fall of 2021 and that may be useful for onboarding new developers.
