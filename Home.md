@@ -13,9 +13,9 @@
 * Include links to code that needs to be installed (and relevant repositories)
 * Requirements (including software and memory)
 
-https://github.com/UTMediaCAT/Post-processor/tree/main/Post_processor
-https://github.com/UTMediaCAT/mediacat-twitter-API-crawler/blob/main/twitter_api_demo.ipynb
-https://github.com/UTMediaCAT/mediacat-domain-crawler
+* https://github.com/UTMediaCAT/Post-processor/tree/main/Post_processor
+* https://github.com/UTMediaCAT/mediacat-twitter-API-crawler/blob/main/twitter_api_demo.ipynb
+* https://github.com/UTMediaCAT/mediacat-domain-crawler
 
 # User Guide
 
