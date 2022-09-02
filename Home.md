@@ -2,10 +2,11 @@
 # About
 
 * What is MediaCat and what is trying to achieve (use cases)
-* Contact info
-** The Slack for this project is teammediacat.slack.com
 * [A document with evolving notes about the next release of MediaCat is available here on Google Docs](https://docs.google.com/document/d/1OHSEe-pdKC8JSf4kAwdH3J1F77YQq_SshuE_KThbCWE/edit#)
 * [A diagram with evolving architecture is available](https://padlet.com/kirstastapelfeldt/sm88l9hv1rzy5ezx)
+
+## Contact info
+* The Slack for this project is teammediacat.slack.com
 
 # Installation
 
