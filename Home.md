@@ -15,13 +15,13 @@
 
 # User Guide
 
-* How to use the software (user perspective)
-* Sample scope
-* [Sample CSV scope input/output](https://docs.google.com/spreadsheets/d/1DJfiLT7XGL0XXttp8q0BKRZkn6swWAQ74gdlcaYG3CI/edit?usp=sharing)
+* How to run this? Once you install this, go to the command line and execute xxx and it will put the output to xxx.
+
 
 # Demo
 
 * Example for how to use
+* [Sample CSV scope input/output](https://docs.google.com/spreadsheets/d/1DJfiLT7XGL0XXttp8q0BKRZkn6swWAQ74gdlcaYG3CI/edit?usp=sharing)
 
 # Troubleshooting
 
