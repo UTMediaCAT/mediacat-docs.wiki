@@ -35,15 +35,15 @@
 * [Sample CSV scope input/output](https://docs.google.com/spreadsheets/d/1DJfiLT7XGL0XXttp8q0BKRZkn6swWAQ74gdlcaYG3CI/edit?usp=sharing)
 * [data stored in MediaCat Instances](https://docs.google.com/document/d/1hCOCtJwJ1zCYdt5-X6Td1WN4Vvx2vJXVriaEoPHQiKE/edit?usp=sharing)
 
-# Team Notes
+# Team-specific documentation 
 
-*[[Mediacat Server Notes]]
-*[[Setting up SSH]]
-*[[JupyterLab]]
-*[[Transferring files between instances]]
-*[[Backup OS]]
-*[[tmp issue and Rebuild Instance]]
-*[Compute Canada Map](https://github.com/UTMediaCAT/mediacat-hidden/blob/main/ComputeCanadaOverview.md)
+* [[Mediacat Server Notes]]
+* [[Setting up SSH]]
+* [[JupyterLab]]
+* [[Transferring files between instances]]
+* [[Backup OS]]
+* [[tmp issue and Rebuild Instance]]
+* [Compute Canada Map](https://github.com/UTMediaCAT/mediacat-hidden/blob/main/ComputeCanadaOverview.md)
 
 # 2021 Overview
 [Here](https://gist.github.com/johnguirgis/a96630c6e1d83b2d5ea2c071600abfd7) are some notes that summarize some of the work done in the Summer & Fall of 2021 and that may be useful for onboarding new developers.
