@@ -8,7 +8,7 @@
 ## Contact info
 * The Slack for this project is teammediacat.slack.com
 
-# Installation
+# Installation and Use
 
 * MediaCat code is stored in three repositories. Each repository contains information about how to run and manage this component of the MediaCat stack.  
 
@@ -30,19 +30,8 @@ Post-processor takes in the data results from both the twitter and domain crawle
 
 * https://github.com/UTMediaCAT/Post-processor/tree/main/Post_processor
 
-# User Guide
-
-* How to run this? Once you install this, go to the command line and execute xxx and it will put the output to xxx.
-
-
-# Demo
-
-* Example for how to use
-* [Sample CSV scope input/output](https://docs.google.com/spreadsheets/d/1DJfiLT7XGL0XXttp8q0BKRZkn6swWAQ74gdlcaYG3CI/edit?usp=sharing)
-
 # Troubleshooting
 
-* Guidance and issues in running the software
 * Additional developer Documentation is linked in the [readme](https://github.com/UTMediaCAT/mediacat-docs/blob/master/README.md)
 
 # Credit
