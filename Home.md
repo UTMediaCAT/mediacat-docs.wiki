@@ -1,32 +1,32 @@
 
-# [[About]]
+# About
 
 * What is MediaCat and what is trying to achieve (use cases)
 * Contact info
 
-# [[Installation]]
+# Installation
 
 * Include links to code that needs to be installed
 * Requirements (including software and memory)
 
-# [[User Guide]]
+# User Guide
 
 * How to use the software (user perspective)
 * Sample scope
 
-# [Demo]
+# Demo
 
 * Example for how to use
 
-# [[Troubleshooting]]
+# Troubleshooting
 
 * Guidance and issues in running the software
 
-# [[Credit]]
+# Credit
 
 * All students that worked on it and grant funding that supported it
 
-# [[Appendices]]
+# Appendices
 
 * [A document with evolving notes about the next release of MediaCat is available here on Google Docs](https://docs.google.com/document/d/1OHSEe-pdKC8JSf4kAwdH3J1F77YQq_SshuE_KThbCWE/edit#)
 * [A diagram with evolving architecture is available](https://padlet.com/kirstastapelfeldt/sm88l9hv1rzy5ezx)
