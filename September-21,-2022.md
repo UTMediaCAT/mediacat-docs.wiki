@@ -8,6 +8,21 @@
 * Shawn: re-adding tags to spreadsheet
   * work on visualizations
 
+# MediaCAT Installation:
+* straightforward, tested some queries, mainly read over the docs 
+* focus on overall design and docs
+* errors: 
+* test results
+* look 
+
+# Visualization:
+* watched zoom session and look at jupyterlab
+* jupyterlab
+
 # Action Items
+* try to reinstall and check for libraries
+
+# Backburner
+* test results
 
 
