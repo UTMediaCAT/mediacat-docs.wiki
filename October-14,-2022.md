@@ -13,6 +13,7 @@
 * web interface 
 
 # Action Items
+* Fenil: update server notes and documentation about how to connect to Graham cloud
 * 
 
 # Backburner
