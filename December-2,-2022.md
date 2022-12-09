@@ -19,12 +19,10 @@
 # MediaCAT set up
 * Twitter crawl set up: 
   * got it running, and then there is a crawl stop 
-  * 
-
+ 
 # Action Item
 * continue to work on setting up instance
 * meet with Shengsong - not until Dec 17th
-* 
 
 # Backburner
 * update server notes and documentation about how to connect to Arbutus
