@@ -35,3 +35,6 @@ leslieagarrettf
     * see https://docs.google.com/spreadsheets/d/1Uyi53IwyNOp92E4M31Q_aiidxAhRLjU4PMokz2hWQYY/edit#gid=0
   * start the Fox twitter crawl?
   * can we tell how far we got on crawls that were in storage?
+* question about twitter crawl: 
+  * Thanks for letting me know about Pbump. I wonder if you specifically skip the problematic tweet whether it can pick up again. 
+  * find other users that were missing
