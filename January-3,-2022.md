@@ -17,6 +17,11 @@ rbbrenner
 MattSchudel
 faaawnt
 WJuckno
+* earlier batch of users:
+raulp_213
+jooleesah
+DamonYoungVSB
+leslieagarrettf
 
 # Action Items
 * set up r-sync between Graham storage and Arbutus storage
