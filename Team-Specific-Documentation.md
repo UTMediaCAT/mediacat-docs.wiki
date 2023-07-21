@@ -15,6 +15,7 @@
 
 # Meeting Notes
    ## 2023 Notes
+* [[July 21, 2023]]
 * [[July 14, 2023]]
 * [[July 6, 2023]]
 * [[June 30, 2023]]
