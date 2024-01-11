@@ -14,6 +14,11 @@
 [Here](https://gist.github.com/johnguirgis/a96630c6e1d83b2d5ea2c071600abfd7) are some notes that summarize some of the work done in the Summer & Fall of 2021 and that may be useful for onboarding new developers.
 
 # Meeting Notes
+
+  ## 2024 Notes
+* [[Jan 11, 2024]]
+
+
    ## 2023 Notes
 * [[Dec 14, 2023]]
 * [[Dec 7, 2023]]
