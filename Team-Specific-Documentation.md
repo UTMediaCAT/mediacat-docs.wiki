@@ -16,6 +16,7 @@
 # Meeting Notes
 
   ## 2024 Notes
+* [[Jan 18, 2024]]
 * [[Jan 11, 2024]]
 
 
